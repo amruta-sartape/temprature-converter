@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background with decorative thermometer image */
+body {
+  background-image: url('https://cdn.pixabay.com/photo/2016/11/29/04/45/thermometer-1866831_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.converter {
+  background-color: rgba(0, 0, 0, 0.6); /* semi-transparent for contrast */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.converter h2 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 24px;
+}
+
+input, select, button {
+  padding: 12px;
+  width: 100%;
+  margin: 10px 0;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+}
+
+input, select {
+  background-color: #fff;
+  color: #333;
+}
+
+button {
+  background-color: #ff7f50;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #e0673d;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffe;
+}
+
+.error {
+  color: #ffb3b3;
+  margin-top: 10px;
+}

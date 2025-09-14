@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <div class="converter">
+    <!-- Heading with thermometer icon -->
+    <h2>
+      🌡️ Temperature Converter 
+      <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" 
+           alt="Thermometer Icon" width="40" style="vertical-align: middle;">
+    </h2>
+
+    <input type="text" id="tempInput" placeholder="Enter temperature">
+
+    <select id="unitSelect">
+      <option value="C">Celsius (°C)</option>
+      <option value="F">Fahrenheit (°F)</option>
+      <option value="K">Kelvin (K)</option>
+    </select>
+
+    <button onclick="convertTemperature()">Convert</button>
+
+    <!-- Display area -->
+    <div class="result" id="result"></div>
+    <div class="error" id="error"></div>
+  </div>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
